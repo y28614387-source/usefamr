@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Course</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ <header>
+    <h1>Register New Course</h1>
+ </header>   
+ <nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">My courses</a></li>
+        <li><a href="add-course.html" class="active">Add course</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+    </ul>
+ </nav>
+ <main>
+    <section>
+       <h2>Course Details</h2> 
+       <form action="#">
+        <label for="cname">Course Name:</label>
+        <input id="cname" placeholder="Enter Course Name.." type="text" required/>
+        <br>
+        <label for="instr">Instructor:</label>
+        <input id="instr" placeholder="Instructor Name.." type="text" required/>
+        <br>
+        <label for="hours">Credit Hours:</label>
+        <input id="hours" placeholder="Enter Credit Hours.." type="number" required/>
+        <br>
+        <label for="notes">Notes:</label>
+        <textarea id="notes" placeholder="Write Any Additional Note.." type="text" style="height: 100px"></textarea>
+        <br>
+        <button type="submit">Save Course</button>
+       </form>
+    </section>
+ </main>
+ <footer>
+            <p>&copy; 2026 personal course organizer | Built for internet technology task</p>
+            <p>Created by: Yousef Amr.</p>
+        </footer>
+</body>
+</html>
